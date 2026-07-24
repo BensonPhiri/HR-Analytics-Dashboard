@@ -11,34 +11,34 @@ HR departments often manage large volumes of employee data, making it difficult 
 
 SOLUTION
 
-Developed an interactive Power BI dashboard that transforms raw HR data into meaningful insights using data modeling, DAX calculations, and interactive visualizations.
+I developed an interactive Power BI dashboard that transforms raw HR data into meaningful insights using data modeling, DAX calculations, and interactive visualizations.
 
 KEY FEATURES
 
-Employee Overview
-Attrition Analysis
-Department Performance
-Gender Diversity Analysis
-Salary Distribution
-Age Group Analysis
-Interactive Filters and Slicers
-KPI Cards
-Dynamic Charts
-Tools & Technologies
-Power BI
-Power Query
-DAX
-Microsoft Excel
-Data Modeling
-Data Visualization
-Skills Demonstrated
-Data Cleaning
-Data Transformation
-Business Intelligence
-Dashboard Development
-KPI Reporting
-Analytical Thinking
-Data Storytelling
+Employee Overview,
+Attrition Analysis,
+Department Performance,
+Gender Diversity Analysis,
+Salary Distribution,
+Age Group Analysis,
+Interactive Filters and Slicers,
+KPI Cards,
+Dynamic Charts,
+Tools & Technologies,
+Power BI,
+Power Query,
+DAX,
+Microsoft Excel,
+Data Modeling,
+Data Visualization,
+Skills Demonstrated,
+Data Cleaning,
+Data Transformation,
+Business Intelligence,
+Dashboard Development,
+KPI Reporting,
+Analytical Thinking,
+Data Storytelling.
 
 DASHBOARD PREVIEW
 
@@ -48,7 +48,7 @@ DASHBOARD PREVIEW
 
 FUTURE IMPROVEMENTS
 
-Connect to a live SQL database.
-Add predictive attrition analysis using Python.
+Connecting to a live SQL database.
+Adding predictive attrition analysis using Python.
 Automate scheduled data refreshes.
 Expand workforce forecasting metrics.
